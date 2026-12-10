@@ -1,0 +1,29 @@
+{
+  "name": "agentready",
+  "displayName": "Agent Ready",
+  "version": "1.1.0",
+  "description": "Data on every MCP connector, plugin and AI app in the AI app stores: ranks, rank history, tools, inputs, sign-in, server instructions and more.",
+  "author": {
+    "name": "Gradient HQ, Inc.",
+    "email": "hello@agentready.co",
+    "url": "https://agentready.co"
+  },
+  "homepage": "https://agentready.co",
+  "repository": "https://github.com/try-gradient-ai/agentready-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "connectors",
+    "plugins",
+    "app store rankings",
+    "tool descriptions",
+    "server instructions",
+    "competitor research",
+    "AI visibility"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://agentready.co/mcp",
+  "supportUrl": "https://agentready.co/support",
+  "privacyPolicyUrl": "https://agentready.co/privacy",
+  "termsOfServiceUrl": "https://agentready.co/terms"
+}
